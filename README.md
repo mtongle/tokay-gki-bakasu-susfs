@@ -1,5 +1,10 @@
 # tokay-gki-bakasu-susfs
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+> **declauded**：本项目禁止 Anthropic 使用其内容（代码、文档、数据），包括用于模型训练与研究；Anthropic 的爬虫（ClaudeBot / anthropic-ai / Claude-SearchBot）不得抓取。
+
+
 Google Pixel 9（`tokay`，Tensor G4 / zumapro）自编译 GKI 内核，内置 **BakaSU** 与 **SUSFS**，纯 GKI 路线（不改 vendor 分区）。
 
 - 内核版本：`6.1.176-android14-11-g45bc826d05a2`
